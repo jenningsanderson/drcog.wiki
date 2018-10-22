@@ -1,1 +1,5 @@
 Welcome to the drcog wiki!
+* Workflow: [Click Here](https://github.com/geochasm/DRCOG_Buildings/blob/master/workflow.md)
+* DRCOG Import Wiki: [Click Here](https://wiki.openstreetmap.org/wiki/Denver_Planimetrics_Import)
+* Import Guidelines: [Click Here](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
+* Frequently Asked Questions: [Click Here](https://github.com/jenningsanderson/drcog/wiki/Frequently-Asked-Questions)
