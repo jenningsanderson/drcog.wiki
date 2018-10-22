@@ -3,3 +3,4 @@ Welcome to the drcog wiki!
 * DRCOG Import Wiki: [Click Here](https://wiki.openstreetmap.org/wiki/Denver_Planimetrics_Import)
 * Import Guidelines: [Click Here](https://wiki.openstreetmap.org/wiki/Import/Guidelines)
 * Frequently Asked Questions: [Click Here](https://github.com/jenningsanderson/drcog/wiki/Frequently-Asked-Questions)
++ Beginner Experience Block Walk-Through with Screenshots: [Click Here](https://github.com/jenningsanderson/drcog/blob/master/docs/OSM-DRCOG-Import_Beginner-Experience_Block_Walk-Through_with_Screenshots)
